@@ -9,7 +9,7 @@ OpenStorage is an API abstraction layer providing support for multiple public AP
 
 OpenStoage makes it simple for developers to write a single implementation which supports many methods of control:
 
-![openstorage](docs/images/openstorage.png)
+![openstorage](https://github.com/skhalife/openstorage/blob/master/docs/images/openstorage.png)
 
 Not only does OpenStorage allow storage developers to integrated their storage system with container orchestrations systems,
 but also enables applications developers to use the OpenStorage SDK to manage and expose the latest storage features to their
