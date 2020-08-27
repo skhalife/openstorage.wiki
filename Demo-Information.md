@@ -1,7 +1,7 @@
 # KubeCon Europe 2020 Open Storage with KinD & Actions Demo
 Thanks everyone for attending out KubeCon Session.
 Check out our demo [slides](demo/Kind-ly_Validating_your_K8s_Apps_Automatically_per_PR.pdf):
-[![ppt](demo/ppt-screenshot.png)](demo/Kind-ly_Validating_your_K8s_Apps_Automatically_per_PR.pdf)
+[![ppt](https://github.com/skhalife/openstorage/blob/master/demo/ppt-screenshot.png)](demo/Kind-ly_Validating_your_K8s_Apps_Automatically_per_PR.pdf)
 
 Helpful Links:
 - CI/CD pipeline used with GitHub Actions is under [.github directory](.github/workflows/kind-testing.yml)
